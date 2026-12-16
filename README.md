@@ -108,7 +108,8 @@ inputs.lucidglyph.url = "github:maximilionus/lucidglyph";
 ```
 
 > Append a release tag to the URL (`github:maximilionus/lucidglyph/<tag>`) to
-> get updates only on new releases.
+> get updates only on new releases. Releases up to `0.16.1` do not include the
+> flake.
 
 NixOS:
 ```nix
